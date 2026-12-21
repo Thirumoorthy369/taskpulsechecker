@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="TaskPulse">
+  <defs>
+    <linearGradient id="tp-mask-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="55%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#tp-mask-bg)"/>
+  <g transform="translate(80 80) scale(0.6875)">
+    <rect x="112" y="104" width="288" height="304" rx="44" fill="#0F172A" fill-opacity="0.24"/>
+    <path d="M168 206l28 28 54-56" fill="none" stroke="#FFFFFF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="276" y="194" width="76" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.95"/>
+    <circle cx="188" cy="284" r="15" fill="#93C5FD"/>
+    <rect x="224" y="272" width="128" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.8"/>
+    <circle cx="188" cy="340" r="15" fill="#93C5FD" fill-opacity="0.72"/>
+    <rect x="224" y="328" width="96" height="24" rx="12" fill="#FFFFFF" fill-opacity="0.6"/>
+  </g>
+</svg>

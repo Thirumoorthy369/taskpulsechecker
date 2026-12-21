@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "TaskPulse",
+    "slug": "taskpulse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "taskpulse",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#F8F9FB",
+    "android": {
+      "package": "com.taskpulse.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#2563EB"
+      }
+    },
+    "plugins": [
+      [
+        "react-native-android-widget",
+        {
+          "widgets": [
+            {
+              "name": "Recent3Tasks",
+              "label": "Recent 3 Tasks",
+              "description": "Shows your 3 most recently added TaskPulse tasks on your home screen.",
+              "minWidth": "250dp",
+              "minHeight": "120dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 2,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            },
+            {
+              "name": "Recent5Tasks",
+              "label": "Recent 5 Tasks",
+              "description": "Shows your 5 most recently added TaskPulse tasks on your home screen.",
+              "minWidth": "250dp",
+              "minHeight": "180dp",
+              "targetCellWidth": 4,
+              "targetCellHeight": 3,
+              "resizeMode": "horizontal|vertical",
+              "updatePeriodMillis": 1800000
+            }
+          ]
+        }
+      ]
+    ]
+  }
+}

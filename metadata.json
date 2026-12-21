@@ -1,0 +1,6 @@
+{
+  "name": "TaskPulse",
+  "description": "Offline-first installable task manager with smart local note analysis, insights, and a Recent 5 Tasks home widget.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
